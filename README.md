@@ -14,9 +14,10 @@
 - **Workflows in the TUI.** A Workflows panel (`Alt+F`) with a catalog and a list of runs, forms for starting a workflow, and markers for workflow sessions. Sessions waiting for the user are marked with `!`.
 - **Session launch.** Exact resume of a native conversation, `--read-only` sessions confined to their directory and permission profile without inherited API keys, `--no-parent-dir`, and removal of sub-sessions together with their parent.
 - **Fixes.** Attaching from inside tmux and detecting a working Codex session.
-- **Size.** 259 files changed, about 57,000 lines added, mostly in `internal/workflow`, `internal/ui`, `internal/session` and `cmd/agent-deck`.
+- **No CI.** The original's CI and bot configuration is removed, and GitHub Actions is disabled.
+- **Size.** Without the CI removal, 259 files changed, about 57,000 lines added, mostly in `internal/workflow`, `internal/ui`, `internal/session` and `cmd/agent-deck`.
 
 ## Where to find the changes
 
 - Branch `main`: all changes, 352 commits from 2026-11-26 to 2026-12-12.
-- [Comparison with the base commit](https://github.com/Sage-Cat/agent-deck/compare/5a8048b796044f96e6486fec312d73954a0c2b8f...main)
+- [Comparison with the base commit](https://github.com/Sage-Cat/agent-deck-complex/compare/5a8048b796044f96e6486fec312d73954a0c2b8f...main)
